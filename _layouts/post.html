@@ -1,0 +1,13 @@
+---
+layout: writing
+---
+<a class="back" href="../">← All writing</a>
+
+<h1>{{ page.title }}</h1>
+<p class="meta">{{ page.date | date: "%B %-d, %Y" }}{% if page.tag %} · <span class="tag">{{ page.tag }}</span>{% endif %}</p>
+
+<article>
+{{ content }}
+</article>
+
+<p class="signoff">To more life.</p>

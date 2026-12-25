@@ -1,0 +1,30 @@
+---
+layout: writing
+title: Writing
+---
+<a class="back" href="../">← Home</a>
+
+<h1>Travel, thoughts &amp; books</h1>
+<p class="meta">Notes from trips, things I'm thinking about, and what I'm reading.</p>
+
+<h2>Posts</h2>
+{% if site.posts.size > 0 %}
+  {% for post in site.posts %}
+  <a class="post" href="{{ post.url | split: '/' | last }}/">
+    <span class="t">{{ post.title }}</span>
+    <span class="right">{% if post.tag %}<span class="tag">{{ post.tag }}</span>{% endif %}<span>{{ post.date | date: "%b %Y" }}</span></span>
+  </a>
+  {% endfor %}
+{% else %}
+  <p class="empty">First post coming soon.</p>
+{% endif %}
+
+{% if site.data.books and site.data.books.size > 0 %}
+<h2>Books</h2>
+{% for book in site.data.books %}
+<div class="book">
+  <span class="t">{{ book.title }}</span>{% if book.author %} <span class="by">· {{ book.author }}</span>{% endif %}
+  {% if book.note %}<p>{{ book.note }}</p>{% endif %}
+</div>
+{% endfor %}
+{% endif %}
