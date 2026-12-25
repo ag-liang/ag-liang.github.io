@@ -47,6 +47,14 @@
 
   .empty { color: var(--muted); }
 
+  /* Category cards on the To more life page */
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 0.75rem; margin-top: 1rem; }
+  .card { display: flex; flex-direction: column; gap: 0.2rem; padding: 1.1rem 1.15rem; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; transition: border-color .15s, transform .15s; }
+  .card:hover { border-color: #cfcfcf; transform: translateY(-2px); }
+  .card .t { font-weight: 500; }
+  .card .blurb { color: var(--muted); font-size: 0.92rem; }
+  .card .count { color: var(--muted); font-size: 0.8rem; margin-top: 0.6rem; }
+
   /* Post body */
   article { font-size: 1.075rem; line-height: 1.8; }
   article h2 { font-size: 1.25rem; font-weight: 600; text-transform: none; letter-spacing: 0; color: var(--text); margin: 2.5rem 0 0.75rem; }

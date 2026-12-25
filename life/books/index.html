@@ -1,0 +1,19 @@
+---
+layout: writing
+title: Book list
+---
+<a class="back" href="../">← To more life</a>
+
+<h1>Book list</h1>
+<p class="meta">What I've been reading.</p>
+
+{% if site.data.books and site.data.books.size > 0 %}
+{% for book in site.data.books %}
+<div class="book">
+  <span class="t">{{ book.title }}</span>{% if book.author %} <span class="by">· {{ book.author }}</span>{% endif %}
+  {% if book.note %}<p>{{ book.note }}</p>{% endif %}
+</div>
+{% endfor %}
+{% else %}
+<p class="empty">Coming soon.</p>
+{% endif %}

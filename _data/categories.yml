@@ -1,0 +1,22 @@
+# The categories on the "To more life" page, in this order.
+#
+# To add one (say, Surfing):
+#   1. Add it below:   - name: Surfing
+#                        slug: surfing
+#                        blurb: One short line.
+#   2. Copy the folder life/cooking to life/surfing and change "Cooking" to "Surfing" inside it.
+#   3. Give posts `tag: Surfing`.
+#
+# Book list is special: it reads from _data/books.yml instead of posts.
+
+- name: Cooking
+  slug: cooking
+  blurb: Things I've been making.
+
+- name: Traveling
+  slug: traveling
+  blurb: Places I've been.
+
+- name: Book list
+  slug: books
+  blurb: What I've been reading.

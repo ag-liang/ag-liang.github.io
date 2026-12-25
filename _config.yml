@@ -1,8 +1,8 @@
 title: Agnes Liang
 markdown: kramdown
 
-# Each post lives at writing/<post-name>/
-permalink: /writing/:title/
+# Each post lives at life/<post-name>/
+permalink: /life/:title/
 
 exclude:
   - README.md

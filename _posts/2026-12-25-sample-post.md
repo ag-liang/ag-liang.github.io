@@ -1,6 +1,6 @@
 ---
 title: Sample post
-tag: Thoughts
+tag: Traveling
 published: false   # remove this line (or copy the file) for a real post
 ---
 
@@ -9,7 +9,7 @@ This is a sample post so you can see how writing works. It's hidden from the liv
 **How to write a post:**
 
 1. Make a new file in the `_posts` folder named `YEAR-MONTH-DAY-short-title.md`, for example `2027-01-10-two-weeks-in-japan.md`.
-2. At the top, keep the block between the `---` lines and change the `title` and `tag` (for example Travel, Thoughts or Books).
+2. At the top, keep the block between the `---` lines and change the `title` and `tag`. The tag picks the category: `Cooking` or `Traveling` (spelled exactly like that). To add a new category, see the notes at the top of `_data/categories.yml`.
 3. Write the rest in plain text. A blank line starts a new paragraph.
 
 ## Formatting cheat sheet

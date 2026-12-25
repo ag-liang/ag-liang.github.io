@@ -1,0 +1,26 @@
+---
+layout: writing
+title: To more life
+---
+<a class="back" href="../">← Home</a>
+
+<h1><em>To more life</em></h1>
+<p class="meta">Things outside of work.</p>
+
+<div class="cards">
+{% for cat in site.data.categories %}
+  {% if cat.slug == "books" %}
+    {% assign count = site.data.books.size | default: 0 %}
+    {% assign unit = "book" %}
+  {% else %}
+    {% assign matches = site.posts | where: "tag", cat.name %}
+    {% assign count = matches.size %}
+    {% assign unit = "post" %}
+  {% endif %}
+  <a class="card" href="{{ cat.slug }}/">
+    <span class="t">{{ cat.name }}</span>
+    <span class="blurb">{{ cat.blurb }}</span>
+    <span class="count">{% if count > 0 %}{{ count }} {{ unit }}{% if count > 1 %}s{% endif %}{% else %}Coming soon{% endif %}</span>
+  </a>
+{% endfor %}
+</div>

@@ -1,0 +1,19 @@
+---
+layout: writing
+---
+<a class="back" href="../">← To more life</a>
+
+<h1>{{ page.title }}</h1>
+{% if page.blurb %}<p class="meta">{{ page.blurb }}</p>{% endif %}
+
+{% assign posts = site.posts | where: "tag", page.title %}
+{% if posts.size > 0 %}
+  {% for post in posts %}
+  <a class="post" href="../{{ post.url | split: '/' | last }}/">
+    <span class="t">{{ post.title }}</span>
+    <span class="right">{{ post.date | date: "%b %Y" }}</span>
+  </a>
+  {% endfor %}
+{% else %}
+  <p class="empty">Coming soon.</p>
+{% endif %}
